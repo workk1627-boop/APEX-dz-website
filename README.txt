@@ -1,0 +1,1 @@
+APEX V2: NO ONLINE PAYMENT. Customers see product image, name, price, material and sizes, then fill name/phone/wilaya/address/size/quantity to send an order request. To add a real image: create images folder, upload image, then change image:"" in script.js to image:"images/your-file.jpg". Change price with price:25 and name with name:"APEX BLACK TEE".
